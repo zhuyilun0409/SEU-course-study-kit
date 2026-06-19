@@ -1,0 +1,45 @@
+{
+  "title": "Example Course Assessment",
+  "total_points": 100,
+  "duration_minutes": 120,
+  "paper_count": 2,
+  "difficulty": {
+    "foundational": 0.3,
+    "standard": 0.5,
+    "challenging": 0.2
+  },
+  "source_policy": {
+    "allow_original_questions": true,
+    "label_original_questions": true
+  },
+  "sections": [
+    {
+      "id": "single-choice",
+      "type": "single_choice",
+      "label": "Single-choice questions",
+      "count": 10,
+      "points_each": 2,
+      "answer_required": true,
+      "rubric_required": false
+    },
+    {
+      "id": "short-answer",
+      "type": "short_answer",
+      "label": "Short-answer questions",
+      "count": 5,
+      "points_each": 8,
+      "answer_required": true,
+      "rubric_required": true
+    },
+    {
+      "id": "case-analysis",
+      "type": "case_analysis",
+      "label": "Case analysis",
+      "count": 2,
+      "points_each": 20,
+      "answer_required": true,
+      "rubric_required": true
+    }
+  ]
+}
+

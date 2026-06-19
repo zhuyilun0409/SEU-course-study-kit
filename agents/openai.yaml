@@ -1,0 +1,4 @@
+interface:
+  display_name: "Course Study Kit"
+  short_description: "Build study guides and configurable exams from course files"
+  default_prompt: "Use $course-study-kit to analyze my course materials and create a study guide and assessment package."
